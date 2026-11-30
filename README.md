@@ -1,8 +1,6 @@
 # Multi-User-RAG-Chatbot
 A secure, multi-user Retrieval-Augmented Generation (RAG) platform for intelligent document processing, semantic search, personalized knowledge retrieval, and context-aware AI conversations using Python, FastAPI, LangChain, ChromaDB, and LLMs.
 
-# multiuser_article-pdf_rag_chatbot
-This project combines LLMs, RAG (Retrieval-Augmented Generation), authentication, and a full-stack interface — to create a personalized AI chatbot where each user can upload research papers or URLs and chat with their own data.
 🧠 Multi-User RAG Chatbot (FastAPI + Streamlit)
 
 A complete end-to-end Retrieval-Augmented Generation (RAG) chatbot system supporting multiple users, each with their own context, vector database, and chat history.
